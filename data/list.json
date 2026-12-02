@@ -355,6 +355,15 @@
                     "added": "2026-11-10"
                 },
                 {
+                    "name": "Nota Gateway",
+                    "url": "https://notagateway.com.br",
+                    "description": "API REST (JSON) para emitir NFS-e, NF-e, NFC-e, CT-e e DC-e em todo o Brasil. Antiga eNotas Gateway.",
+                    "tags": [
+                        "api"
+                    ],
+                    "added": "2026-12-02"
+                },
+                {
                     "name": "PlugNotas",
                     "url": "https://docs.plugnotas.com.br/",
                     "description": "API da Tecnospeed para NF-e, NFC-e e NFS-e em milhares de municípios.",
