@@ -399,6 +399,15 @@
                         "codigo-aberto"
                     ],
                     "added": "2026-11-10"
+                },
+                {
+                    "name": "SI5 Global",
+                    "url": "https://global.si5.com.br/conectores",
+                    "description": "Servidor MCP remoto que devolve NCM, CEST, marca e foto do produto pelo código de barras (GTIN/EAN), para cadastrar itens da nota.",
+                    "tags": [
+                        "gratis"
+                    ],
+                    "added": "2026-12-10"
                 }
             ]
         },
