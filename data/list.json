@@ -375,6 +375,16 @@
                     "added": "2026-11-10"
                 },
                 {
+                    "name": "SendNF",
+                    "url": "https://sendnf.com/desenvolvedores/",
+                    "description": "API para NFS-e, NF-e e NFC-e, com modo de teste gratuito e servidor MCP.",
+                    "tags": [
+                        "pago",
+                        "api"
+                    ],
+                    "added": "2026-12-25"
+                },
+                {
                     "name": "Webmania",
                     "url": "https://webmaniabr.com/docs/rest-api-nfe/",
                     "description": "API REST para NF-e, NFC-e e NFS-e.",
