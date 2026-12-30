@@ -399,6 +399,16 @@
                         "codigo-aberto"
                     ],
                     "added": "2026-11-10"
+                },
+                {
+                    "name": "Monitor SEFAZ",
+                    "url": "https://github.com/felipesauer/monitor-sefaz",
+                    "description": "Status ao vivo dos webservices da SEFAZ para NF-e, NFC-e, CT-e, MDF-e e outros nas 27 UFs, com servidor MCP, CLI, API e alertas.",
+                    "tags": [
+                        "codigo-aberto",
+                        "gratis"
+                    ],
+                    "added": "2026-12-30"
                 }
             ]
         },
